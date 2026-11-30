@@ -1,0 +1,1 @@
+[{"name": "marco", "secret_number": 6, "attemps": 8, "date": "2026-11-30 16:40:13.981133", "wrong_guesses": [22, 18, 17, 15, 10, 9, 5]}]
