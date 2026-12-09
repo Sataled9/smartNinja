@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <h1>Pretvornik</h1>
+
+    <form action="/convert" method="post">
+
+        <input type="text" name="kms" placeholder="Vnesite številko kilometrov ...">
+        <br><br>
+        <bnutton>Pretvori</bnutton>
+
+    </form>
+    <!---       JINJA     za  prebrat 15,16,17 to je za nalogo do srede   ----->
+    {% if result %}
+
+        <h3>{{result}}</h3>
+
+    {% else %}
+    
+        <h3>Tukaj bodo prikazani rezultati pretvorbe</h3>
+
+    {% endif %}
+
+</body>
+</html>

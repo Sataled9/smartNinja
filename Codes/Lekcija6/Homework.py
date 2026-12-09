@@ -32,8 +32,6 @@ wrong_guesses = []
 
 #secret = 12 #intiger ker je brez navednic
 
-
-
 # Whaile Loop + keyword BRAKE
 #while secret_not_found == True:
 
