@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the secret number</title>
+</head>
+<body>
+
+    <h1>Guess the secret number</h1>
+
+    <h3>Player: {{username}}</h3>
+    <h3>Best score: {{score}}</h3>
+
+    <form action="/game" method="post">
+        
+         <input type="text" placeholder="Enter your guess ..." name="guess">
+         <br> <br>
+         <button type="submit">SUBMIT</button>
+
+
+    </form>
+
+    {% if message %}
+       
+       <h3>{{message}}</h3>
+    
+    {% else %}
+        
+        <h3> Enter your first guess</h3>
+    
+    {% endif %}
+
+</body>
+</html>
