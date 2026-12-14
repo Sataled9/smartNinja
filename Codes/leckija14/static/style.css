@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    text-transform: uppercase;
+    margin: 50px 0 50px;
+    font-family: 'Ubuntu', sans-serif;
+    color: #b1b1b1b3;
+}
+
+span {
+    color: #2561f9;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+input {
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #006aff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Ubuntu', sans-serif;
+    font-weight: 500;
+}
+
+h3 {
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Ubuntu', sans-serif;
+    color: #232323;
+    font-weight: 700;
+}
