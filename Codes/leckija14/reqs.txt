@@ -1,1 +1,3 @@
-Flesk
+Prettytable
+Flask
+Gunicorn
