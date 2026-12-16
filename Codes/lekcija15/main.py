@@ -26,7 +26,7 @@ def index():
         api_key = os.environ.get("API_KEY")
 
         # URL za klic/zahtevek ki vklučuje zgornje 3 parametre 
-        url = "https://api.openweathermap.org/data/2.5/weather?q={0}&units={1}&appid={2}" .format(city, units, api_key)
+                url = "https://api.openweathermap.org/data/2.5/weather?q={0}&units={1}&appid={2}".format(city, units, api_key)
 
         # Klic/zahtevek , povratne infi sharnjene v spremeljivki
         data = requests.get(url=url)
